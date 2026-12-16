@@ -1,0 +1,87 @@
+@import "variable";
+
+
+.latest-swiper-slide{
+	height: auto;
+	width: 33.5%;
+}
+
+.design-swiper-slide{
+	height: auto;
+	width: 23%;
+}
+// Cursor hint that the slider can be dragged
+.category-swiper,
+.latest-swiper,
+.design-swiper {
+  cursor: grab;
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+// ---------- Best Design Jewels: wrapper + arrows ----------
+.slider-wrap {
+  position: relative;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 42%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 13px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+
+  // Left arrow: white with	 dark border
+  &--prev {
+    left: 6px;
+    background-color: $color-white;
+    border: 1px solid $color-dark;
+    color: $color-dark;
+
+    &:hover {
+      background-color: $color-dark;
+      color: $color-white;
+    }
+  }
+
+  // Right arrow: solid orange
+  &--next {
+    right: 6px;
+    background-color: $color-accent;
+    border: 1px solid $color-accent;
+    color: $color-white;
+
+    &:hover {
+      background-color: $color-dark;
+      border-color: $color-dark;
+    }
+  }
+
+  // On wide screens the arrows sit outside the cards (like the design)
+  @include up($bp-xxl) {
+    &--prev {
+      left: -60px;
+      box-shadow: none;
+    }
+
+    &--next {
+      right: -60px;
+      box-shadow: none;
+    }
+  }
+
+  // Swiper adds this class on the first/last slide
+  &.swiper-button-disabled {
+    opacity: 0.35;
+    pointer-events: none;
+  }
+}

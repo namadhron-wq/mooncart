@@ -1,0 +1,2365 @@
+<!DOCTYPE html>
+<html lang="en" >
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Shop premium Jewelry, rings nacklaces and earrings at Mooncart.">
+		<meta name="keywords" content="Jewelry, diamond rings, gold nacklaces, earrings">
+		<meta name="author" content="Mooncart">
+		<meta name="robots" content="index, follow">
+		<meta name="theme-color" content="#b8860b">
+		<!-- open graph -->
+		<meta property="og:title" content="Mooncart | Elegant Jewelry Store">
+		<meta property="og:discription" content="Discover beautiful jewelry collection at Mooncart. Find your perfect style.">
+		<meta property="og:image" content="https://mooncart.com/images/mooncart.png">
+		<meta property="og:type" content="website">
+		<meta property="og:url" content="https://mooncart.com/">
+		<!-- twiter cards -->
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Mooncart | Jewelry Store">
+		<meta name="twitter:description" content="Discover beautiful jewelry for every occasion.">
+		<meta name="twitter:image" content="https://yourdomain.com/images/mooncart.png">
+		<!-- title -->
+		<title>Mooncart | Jewelry Store</title>
+		
+		<link rel="icon" type="image/png" href="images/favicon-32x32.png">
+		<!-- Google Fonts: Cormorant Garamond (headings) + Poppins (body) -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+		<!-- Bootstrap Icons (icon font) -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+		<!-- Swiper CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+		<!-- Our compiled SCSS (always loaded last so it can override) -->
+		<link href="css/style.css" rel="stylesheet">
+	</head>
+
+	<body>
+
+		<div class="topbar" id="topbar">
+			<div class="container-fluid px-xl-5">
+				<div class="topbar__inner">
+
+					<p class="topbar__text d-none d-xl-block mb-0">
+						Monday - Friday &nbsp; 9:00AM - 5:00PM
+					</p>
+
+					<p class="topbar__offer mb-0">
+						50% Discount for All Rings
+					</p>
+
+					<div class="topbar__right d-none d-xl-flex align-items-center gap-5">
+						<a href="#" class="topbar__link">Today's Deal</a>
+						<a href="#" class="topbar__link">Great Deals</a>
+						<a href="#" class="topbar__link">Gift Vouchers</a>
+
+						<button type="button" class="topbar__close js-topbar-close fs-5 fw-900" aria-label="Close top bar">
+							<i class="bi bi-x-lg"></i>
+						</button>
+					</div>
+
+				</div>
+			</div>
+			
+		</div>
+
+		<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" role="dialog" >
+			<div class="modal-dialog">
+				<div class="modal-content modal-card">
+					<div class="modal-header">
+						<h2 class="modal-title fs-5" id="exampleModalLabel">LOGIN</h2>
+						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+					</div>
+					<div class="modal-body">
+						<form action="#">
+							<div class="mb-3">
+								<label class="form-label">Email Address</label>
+								<input type="email" class="form-control rounded-pill"
+								placeholder="Enter your email" required>
+							</div>
+							
+							<div class="mb-3">
+								<label for="password" class="form-label">Password</label>
+								<input type="password" class="form-control rounded-pill" id="password" placeholder="Enter Your Password">
+							</div>
+
+							<div class="form-check mb-3">
+								<label class="form-check-label" for="checkChecked">
+									Remember me
+								</label>
+								<input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+							</div>
+
+							<button type="button" class="btn btn-secondary border-0 w-100 rounded-pill"> Log in</button>
+						</form>
+					</div>
+					<div class="modal-footer justify-content-center">
+						<p>Don't have an account ? 
+							<button type="button" class="btn p-0 border-0 site-header__login d-none d-xl-inline" data-bs-toggle="modal" data-bs-target="#registerModal">
+								Register
+							</button>
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+
+			<div class="modal-dialog modal-dialog-centered">
+
+				<div class="modal-content">
+
+					<div class="modal-header p-4">
+						<div class="modal-content-2">
+							<h3 class="modal-title mb-2">Create Account</h3>
+							<p class="text-muted text-center m-0">
+								Create your Mooncart account
+							</p>
+						</div>
+
+						<button type="button" class="btn-close"
+							data-bs-dismiss="modal" aria-label="Close">
+						</button>
+					</div>
+
+					<div class="modal-body">
+
+
+						<form class="registration-form">
+
+							<div class="mb-3">
+								<label class="form-label">Full Name</label>
+								<input type="text" class="form-control rounded-pill"
+								placeholder="Enter your full name" required>
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label">Email Address</label>
+								<input type="email" class="form-control rounded-pill"
+								placeholder="Enter your email" required>
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label">Password</label>
+								<input type="password" class="form-control rounded-pill"
+								placeholder="Create password" required>
+							</div>
+
+							<div class="mb-3">
+								<label class="form-label">Confirm Password</label>
+								<input type="password" class="form-control rounded-pill"
+								placeholder="Confirm password" required>
+							</div>
+
+							<div class="form-check mb-3">
+								<input class="form-check-input" type="checkbox" id="terms" required>
+								<label class="form-check-label " for="terms">
+									I agree to the Terms & Conditions
+								</label>
+							</div>
+
+							<button type="submit" class="btn btn-secondary rounded-pill w-100">
+								Create Account
+							</button>
+
+						</form>
+
+						<p class="text-center mt-3 mb-0">
+							Already have an account?
+							<button type="button" class="btn p-0 border-0 site-header__login d-none d-xl-inline" data-bs-toggle="modal" data-bs-target="#exampleModal">
+								Login
+							</button>
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<!-- Wishlist Offcanvas -->
+		<div class="offcanvas offcanvas-end mc-wishlist"
+			data-bs-scroll="true"
+			tabindex="-1"
+			id="offcanvasScrolling"
+			aria-labelledby="offcanvasScrollingLabel"
+			role="dialog">	
+
+			<div class="offcanvas-header">
+
+				<div>
+					<h2 class="offcanvas-title" id="offcanvasScrollingLabel">
+						My Wishlist
+					</h2>
+
+					<p class="mb-0">Your favourite jewellery pieces.</p>
+				</div>
+
+				<button type="button"
+					class="btn-close"
+					data-bs-dismiss="offcanvas"
+					aria-label="Close">
+				</button>
+
+			</div>
+
+			<div class="offcanvas-body">
+
+				<div class="wishlist-info">
+				
+				</div>
+
+				<div class="wishlist-products">
+				
+					<p class="product-card__price">
+						
+					</p>
+					
+				</div>
+			</div>
+
+		</div>
+
+		<!-- end -->
+
+		<!-- shooping cart offcanvase -->
+		<div class="offcanvas offcanvas-end d-flex flex-column h-100" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel" role="dialog">
+			<section class="Offcanvas__shopping-cart d-flex flex-column h-100 min-vh-100">
+			
+				<div class="offcanvas-header px-3 flex-shrink-0">
+					<h3 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">My Cart</h3>
+					<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+				</div>
+				<div class="offcanvas-body px-3 flex-grow-1 min-vh-0 overflow-y-auto">
+					<div class="shopping-cart">
+						
+						<div class="add-products">
+
+						</div>
+					</div>
+				</div>
+
+				<div class="product-cart__footer flex-shrink-0 mb-4 cart-payment">
+					<div class="product-cart__content text-center m-auto px-3">
+
+						<div class="product-cart__shipping d-flex justify-content-between px-3 mb-3">
+							<span class="product-cart__label my-2">Shipping</span>
+							<strong class="product-cart__price">Free</strong>
+						</div>
+
+						<div class="product-cart__subtotal d-flex justify-content-between px-3 mb-3">
+							<strong>Subtotal</strong>
+							<strong class="cart-subtotal">$0.00</strong>
+						</div>
+
+						<div class="product-cart__label d-flex justify-content-between px-3 mb-3">
+							<strong>Total</strong>
+							<strong class="cart-total">$0.00</strong>
+						</div>
+
+						<button class="cart__checkout btn btn-primary text-white w-100 rounded-pill">
+							Proceed to Checkout
+						</button>
+
+
+					</div>
+				</div>
+
+			</section>
+		</div>
+
+		<!-- end -->
+		
+		<!-- search bar canvase -->
+
+		<div class="offcanvas offcanvas-top" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel" role="dialog">
+			<section class="product-search">
+				<div class="container">
+					<div class="offcanvas-header px-0">
+						<div class="offcanvase-content d-flex py-3">
+							<h3 class="offcanvas-title mb-2" id="offcanvasTopLabel">Find Your Perfect Jewellery</h3>
+							<small>SEARCH YOUR FAVOURITE COLLECTION</small>
+						</div>
+						<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+					</div>
+					<div class="product-search__wrapper">
+							<div class="product-search__input">
+								<i class="bi bi-search"></i>
+								<input class="border-0" type="text" id="searchInput" placeholder="Search rings, necklaces, earrings...">
+							</div>
+								
+						<div class="product-search__filter">
+							<select id="category-Filter" class="form-select">
+								<option  value="">All Categories</option>
+								<option value="rings">Rings</option>
+								<option value="earrings">Earrings</option>
+								<option value="necklaces">Necklaces</option>
+								<option value="bracelets">Bracelets</option>
+							</select>
+						</div>		
+						<div class="product-search__filter">
+							<select id="price-Filter" class="form-select">
+								<option  value="">Any Price</option>
+								<option value="0 - 50">Under $50</option>
+								<option value="50 - 100">$50 - $100</option>
+								<option value="100 - 150">$100 - $150</option>
+								<option value="150 - 200">$150 - $200</option>
+							</select>
+						</div>		
+						<div class="product-search__filter">
+							<select id="materialFilter" class="form-select">
+								<option value="">All Materials</option>
+								<option value="gold">Gold</option>
+								<option value="silver">Silver</option>
+								<option value="diamond">Diamond</option>
+							</select>
+						</div>
+						<button type="button" id="searchBtn" class="product-search__ btn btn-primary text-white border-0">Search</button>
+					</div>
+					<div class="product-search__links">
+						<a href="#about" class="btn btn-style">
+							 Trending:Rings
+						</a>
+						<a href="#about" class="btn btn-style">
+							 Necklaces
+						</a>
+						<a href="#best-selling" class="btn btn-style">
+							 Earrings
+						</a>
+					</div>
+				</div>
+			
+			</section>
+		</div>
+		
+		<!-- end -->
+		
+		<!-- quickViewCanvas -->
+
+		
+		<div class="offcanvas offcanvas-end quick-view"
+			 tabindex="-1"
+			 id="quickViewCanvas"
+			 aria-labelledby="quickViewLabel">
+
+			<!-- Header -->
+			<div class="offcanvas-header">
+				<h5 class="offcanvas-title" id="quickViewLabel">
+					Quick View
+				</h5>
+
+				<button type="button"
+					class="btn-close"
+					data-bs-dismiss="offcanvas"
+					aria-label="Close">
+				</button>
+			</div>
+
+			<div class="offcanvas-body">
+
+				<!-- Product Gallery -->
+				<div class="quick-view__gallery">
+
+					<div class="swiper quickViewSwiper">
+						<div class="swiper-wrapper" id="quickViewSlides">
+							<!-- Images will load dynamically -->
+						</div>
+
+						<div class="swiper-pagination quick-view-pagination"></div>
+					</div>
+
+				</div>
+
+				<!-- Product Information -->
+				<div class="quick-view__info">
+
+					<p class="quick-view__rating">
+						<i class="bi bi-star-fill"></i>
+						5.0 <span>(12 Reviews)</span>
+					</p>
+
+					<h3 id="quickViewTitle"></h3>
+
+					<p class="quick-view__sku">
+						SKU: MC-PE-002
+					</p>
+
+					<!-- Price -->
+					<div class="quick-view__price">
+						<del id="quickViewOldPrice"></del>
+						<span id="quickViewPrice"></span>
+						<span class="quick-view__discount" id="quickViewDiscount"></span>
+					</div>
+
+					<!-- Description -->
+					<p class="quick-view__description">
+						Elegant jewelry designed to add a beautiful touch
+						to your everyday style and special occasions.
+					</p>
+
+					<!-- Metal Color -->
+					
+					<div class="quick-view__option">
+
+						<h6>Metal Color: <span id="selectedMetalColor">Gold</span></h6>
+
+						<div class="quick-view__colors">
+
+							<button type="button"
+								class="quick-view__color is-active"
+								data-metal-color="Gold"
+								aria-label="Gold">
+							</button>
+
+							<button type="button"
+								class="quick-view__color"
+								data-metal-color="Silver"
+								aria-label="Silver">
+							</button>
+
+							<button type="button"
+								class="quick-view__color"
+								data-metal-color="Rose Gold"
+								aria-label="Rose Gold">
+							</button>
+
+						</div>
+
+					</div>
+
+					<!-- Quantity -->
+			   
+					<div class="quick-view__quantity-control mb-3 rounded-pill">
+
+						<button type="button" class="quantity-minus">−</button>
+
+						<span class="quantity" id="quickViewQuantity">1</span>
+
+						<button type="button" class="quantity-plus">+</button>
+
+					</div>
+
+					<!-- Buttons -->
+					<div class="quick-view__actions">
+						<button type="button" class="quick-view__cart btn btn-secondary rounded-pill w-100">
+							ADD TO CART
+						</button>
+
+						<button type="button" class="quick-view__wishlist"
+							aria-label="Add to wishlist">
+							<i class="bi bi-heart"></i>
+						</button>
+					</div>
+
+					<!-- Product Details -->
+					<div class="accordion quick-view__accordion"
+						id="quickViewAccordion">
+
+						<div class="accordion-item">
+							<h2 class="accordion-header">
+								<button class="accordion-button collapsed"
+									type="button"
+									data-bs-toggle="collapse"
+									data-bs-target="#productDetails">
+									Product Details
+								</button>
+							</h2>
+
+							<div id="productDetails"
+								class="accordion-collapse collapse"
+								data-bs-parent="#quickViewAccordion">
+
+								<div class="accordion-body">
+									<p>Material: 925 Sterling Silver</p>
+									<p>Stone: Freshwater Pearl</p>
+									<p>Closure: Push Back</p>
+									<p>Weight: 4.5 Grams</p>
+								</div>
+							</div>
+						</div>
+
+						<div class="accordion-item">
+							<h2 class="accordion-header">
+								<button class="accordion-button collapsed"
+									type="button"
+									data-bs-toggle="collapse"
+									data-bs-target="#shippingDetails">
+									Shipping & Returns
+								</button>
+							</h2>
+
+							<div id="shippingDetails"
+								class="accordion-collapse collapse"
+								data-bs-parent="#quickViewAccordion">
+
+								<div class="accordion-body">
+									Free Shipping on eligible orders.
+									Easy Returns as per store policy.
+								</div>
+							</div>
+						</div>
+
+					</div>
+
+				</div>
+
+			</div>
+		</div>
+
+
+		<!-- end -->
+		
+		<!-- add to cart toast -->
+
+			
+		<!-- Custom Toast -->
+		<div class="moon-toast" id="moonToast">
+
+			<div class="moon-toast__header">
+				<div class="moon-toast__heading">
+					<i class="bi bi-check-circle-fill"></i>
+					<span id="toastTitle">Added to Cart</span>
+				</div>
+
+				<button type="button" class="moon-toast__close" id="closeToast">
+					<i class="bi bi-x-lg"></i>
+				</button>
+			</div>
+
+			<div class="moon-toast__body">
+				<div class="moon-toast__image">
+					<img src="" id="toastImage" alt="Product">
+				</div>
+
+				<div class="moon-toast__content">
+					<h6 id="toastProductName">Diamond Gold Ring</h6>
+					<p id="toastMessage">Successfully added to your cart.</p>
+
+					<a href="javascript:void(0)" id="toastLink">
+						View Cart <i class="bi bi-arrow-right"></i>
+					</a>
+				</div>
+			</div>
+
+			<div class="moon-toast__progress"></div>
+
+		</div>
+
+
+		<!-- end -->
+		
+	
+
+
+		<header class="site-header" id="siteHeader">
+			<nav class="navbar navbar-expand-xl">
+				<div class="container-fluid px-lg-5">
+
+					<button class="navbar-toggler site-header__toggler"
+						type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#mainMenu"
+						aria-controls="mainMenu"
+						aria-expanded="false"
+						aria-label="Toggle menu">
+
+						<i class="bi bi-list"></i>
+					</button>
+
+					<a class="navbar-brand site-header__logo order-xl-2 mx-auto" href="#home">
+
+						<svg width="36" height="36" viewBox="0 0 100 100"
+							fill="none" xmlns="http://www.w3.org/2000/svg">
+
+							<path d="M10 38 H24 C27 38 29 40 30 43 C33 61 47 73 64 73 C81 73 91 60 91 44"
+							stroke="#1E1E24" stroke-width="5.5"
+							stroke-linecap="round" stroke-linejoin="round"/>
+
+							<path d="M54 20 A 23 23 0 1 0 82 52 A 19 19 0 1 1 54 20 Z"
+							fill="#1E1E24"/>
+
+							<path d="M69 14 L70.8 19.2 L76 21 L70.8 22.8 L69 28 L67.2 22.8 L62 21 L67.2 19.2 Z"
+							fill="#1E1E24"/>
+
+							<path d="M79 29 L81.2 35.3 L87.5 37.5 L81.2 39.7 L79 46 L76.8 39.7 L70.5 37.5 L76.8 35.3 Z"
+							fill="#1E1E24"/>
+
+							<circle cx="48" cy="86" r="5.5" fill="#1E1E24"/>
+							<circle cx="76" cy="86" r="5.5" fill="#1E1E24"/>
+
+						</svg>
+	
+						mooncart
+					</a>
+
+					<div class="site-header__icons order-xl-3 d-flex align-items-center gap-3">
+						<div class="site-header__buttons d-none d-xl-inline">
+
+							<button type="button" 
+								class="btn p-0 border-0 site-header__login d-none d-xl-inline"
+								data-bs-toggle="modal"
+								data-bs-target="#exampleModal">
+								Login
+							</button>
+										/
+							<button type="button"
+								class="btn p-0 border-0 site-header__login d-none d-xl-inline"
+								data-bs-toggle="modal" data-bs-target="#registerModal">
+								Register
+							</button>
+						</div>
+				
+						<button type="button" class="icon-btn"
+							data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop" aria-controls="offcanvasTop"
+							aria-expanded="false"
+							aria-label="Search"
+							title="Search">
+
+							<i class="bi bi-search"></i>
+						</button>
+
+						<button type="button" class="icon-btn"  data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling" aria-label="Wishlist" title="My Favorites">
+							<i class="bi bi-heart"></i>
+							<span class="icon-btn__badge" id="wishlistCount">0</span>
+						</button>
+
+						<button type="button" class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions" aria-label="Cart" title="Shopping Basket">
+							<i class="bi bi-bag"></i>
+							<span class="icon-btn__badge" id="cartCount">0</span>
+						</button>
+
+					</div>
+
+					<div class="collapse navbar-collapse order-lg-1" id="mainMenu">
+
+						<ul class="navbar-nav site-header__menu">
+
+							<li class="nav-item">
+								<a class="nav-link" href="#home">
+									<span class="rotated-star">&#10022;</span> 
+									Home
+								</a>
+							</li>
+
+							<li class="nav-item dropdown">
+								<a class="nav-link" href="#"
+									role="button" 	
+									aria-expanded="false">
+									Shop  <i class="fa-solid fa-angle-down"></i>
+								</a>
+
+								<ul class="dropdown-menu site-header__submenu">
+									<li><a class="dropdown-item" href="#best-selling">Best Selling</a></li>
+									<li><a class="dropdown-item" href="#latest-arrivals">New Arrivals</a></li>
+									<li><a class="dropdown-item" href="#best-design">Best Design</a></li>
+								</ul>
+							</li>
+
+							<li class="nav-item">
+								<a class="nav-link" href="#about">About</a>
+							</li>
+
+							<li class="nav-item dropdown">
+								<a class="nav-link" href="#"
+									role="button"
+									aria-expanded="false">
+									Pages <i class="fa-solid fa-angle-down"></i>
+								</a>
+
+								<ul class="dropdown-menu site-header__submenu">
+									<li><a class="dropdown-item" href="#interview">Designer Interview</a></li>
+									<li><a class="dropdown-item" href="#gallery">Gallery</a></li>
+									<li><a class="dropdown-item" href="#footer">Footer</a></li>
+								</ul>
+							</li>
+
+							<li class="nav-item">
+								<a class="nav-link" href="#footer">Contact Us</a>
+							</li>
+
+						</ul>
+						
+						<!-- Mobile Login / Register   for responsive -->
+
+						<div class="site-header__mobile-auth align-items-center gap-3">
+
+							<button type="button"
+								class="btn p-0 border-0"
+								data-bs-toggle="modal"
+								data-bs-target="#exampleModal">
+								Login
+							</button>
+
+							<span>/</span>
+
+							<button type="button"
+								class="btn p-0 border-0"
+								data-bs-toggle="modal"
+								data-bs-target="#registerModal">
+								Register
+							</button>
+
+						</div>
+
+					</div>
+
+				</div>
+			</nav>
+		</header>
+
+		<main>
+
+			<section class="hero" id="home">
+				<div class="row g-0 align-item-stretch">
+					<div class="col-lg-7 order-2 order-lg-1">
+						<div class="hero__content">
+						<h1 class="hero__title">Exquisite Style For Everyday Wear.</h1>
+						<p class="hero__text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+						<a href="#best-selling" class="btn-round border rounded-pill  text-decoration-none ">
+							<span class="btn-round__icon bg-dark border rounded-circle p-2 text-white"><i class="bi bi-arrow-up-right"></i></span>
+							<span class="btn-round__label text-dark">Shop Now</span>
+						</a>
+
+						</div>
+					</div>
+					<div class="col-lg-5 order-1 order-lg-2">
+						<img src="https://i.pinimg.com/736x/c9/9b/ad/c99badfb0d995640b78333e0783b0ccf.jpg" class="hero__image" alt="Hand wearing a diamond ring">
+					</div>
+				</div>
+			</section>
+
+			<div class="category-strip">
+				<div class="container-custom px-lg-5">
+					<h2 class="d-none">Categories</h2>
+					<div class="swiper category-swiper">
+						<div class="swiper-wrapper">
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-gem"></i><h3>Diamond</h3><p>64 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-suit-diamond"></i><h3>Necklace</h3><p>12 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-droplet"></i><h3>Earrings</h3><p>19 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-record-circle"></i><h3>Bracelet</h3><p>198 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-stars"></i><h3>Jewelry</h3><p>98 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-moon-stars"></i><h3>Necklace</h3><p>195 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-brilliance"></i><h3>Gemstone</h3><p>98 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-flower1"></i><h3>Treasure</h3><p>46 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-award"></i><h3>Classic Ear...</h3><p>270 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-circle"></i><h3>Ring</h3><p>82 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-heart"></i><h3>Pendant</h3><p>54 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-balloon-heart"></i><h3>Anklet</h3><p>31 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-gem"></i><h3>Diamond</h3><p>64 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-suit-diamond"></i><h3>Necklace</h3><p>12 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-droplet"></i><h3>Earrings</h3><p>19 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-record-circle"></i><h3>Bracelet</h3><p>198 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-stars"></i><h3>Jewelry</h3><p>98 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-moon-stars"></i><h3>Necklace</h3><p>195 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-brilliance"></i><h3>Gemstone</h3><p>98 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-flower1"></i><h3>Treasure</h3><p>46 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-award"></i><h3>Classic Ear...</h3><p>270 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-circle"></i><h3>Ring</h3><p>82 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-heart"></i><h3>Pendant</h3><p>54 Items</p></a>
+							<a href="#" class="swiper-slide category-item"><i class="bi bi-balloon-heart"></i><h3>Anklet</h3><p>31 Items</p></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<section class="featured" id="about">
+				<div class="container-lg">
+					<div class="row g-4 ">
+						<div class="col-lg-4">
+							<h2 class="section-title">Featured Categories</h2>
+							<p class="section-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>
+							<a href="#best-selling" class="btn-round border rounded-pill text-decoration-none">
+								<span class="btn-round__icon bg-dark text-white border rounded-circle p-2"><i class="bi bi-arrow-up-right"></i></span>
+								<span class="btn-round__label text-dark">Collection</span>
+							</a>
+						</div>
+						<div class="col-lg-8">
+							<div class="row	g-3">
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile featured__tile--label">
+										<img src="https://i.pinimg.com/736x/7e/6e/b3/7e6eb339150d5f3aba594c3fe456bc53.jpg" class="img-fluid position-relative" alt="Rings collection">
+										<span class="featured__label position-absolute">
+											<strong>Rings</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile">
+										<img src="https://i.pinimg.com/736x/c9/1a/16/c91a169e7b2578956572a141258dd7ca.jpg" class="img-fluid" alt="Diamond earrings">
+										<span class="featured__label position-absolute">
+											<strong>Earrings</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile">
+										<img src="https://i.pinimg.com/736x/39/cb/7e/39cb7e7713f2163b4b293c513fafafb2.jpg" class="img-fluid" alt="Gold necklace">
+										<span class="featured__label position-absolute">
+											<strong>Gold Necklace</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile">
+										<img src="https://i.pinimg.com/736x/9f/df/4a/9fdf4a44ff5b6d956cbf3b943ba11b7f.jpg" class="img-fluid" alt="Diamond ring">
+										<span class="featured__label position-absolute">
+											<strong>Diamond Ring</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile">
+										<img src="https://i.pinimg.com/736x/c6/71/33/c6713304fb2d1ef0c4ba9588a82796f1.jpg" class="img-fluid" alt="Drop earrings">
+										<span class="featured__label position-absolute">
+											<strong>Drop Earrings</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+								<div class="col-6 col-md-4">
+									<a href="#" class="featured__tile">
+										<img src="https://i.pinimg.com/1200x/92/1a/bf/921abf3e27d0ce6580128081a3b225cf.jpg" class="img-fluid" alt="Pearl earrings">
+										<span class="featured__label position-absolute">
+											<strong>Pearl Earrings</strong>
+											<small><i class="bi bi-plus"></i> View Items</small>
+										</span>
+									</a>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="best-selling section-space pt-0" id="best-selling">
+				<div class="container">
+					<div class="text-center mb-5">
+						<h2 class="section-title">Best selling Products</h2>
+						<p class="section-subtitle fs-6">Add Our Products To Weekly Lineup</p>
+						<ul class="product-tabs nav justify-content-center" id="productTabs">
+							<li class="nav-item"><button type="button is-checked" class="product-tabs__btn  border-0 bg-white is-active" data-filter="*">All Items</button></li>
+							<li class="nav-item"><button type="button" class="product-tabs__btn border-0 bg-white" data-filter="new">New Arrivals</button></li>
+							<li class="nav-item"><button type="button" class="product-tabs__btn border-0 bg-white" data-filter="featured">Featured</button></li>
+							<li class="nav-item"><button type="button" class="product-tabs__btn border-0 bg-white" data-filter="best">Best Seller</button></li>
+						</ul>
+					</div>
+					<div class="row g-4 product-grid" id="productGrid">
+						<div class="col-6 col-lg-3 product-item top-45" data-category="new best">
+							<article class="product-card" data-product-id="product-1">
+								<div class="product-card__image">
+								
+									<span class="product-card__badge">25%</span>
+									
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose gold flower earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose gold flower earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose gold flower earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose gold flower earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination mt-4"></div>
+									</div>
+									
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2026-12-28T23:59:59">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>
+									
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Rose Flower Earrings</a></h3>
+									<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+						
+						<div class="col-6 col-lg-3 product-item" data-category="featured">
+							<article class="product-card" data-product-id="product-2">
+								<div class="product-card__image">
+									<span class="product-card__badge">23%</span>
+									
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+											</div>
+											
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									
+									</div>
+									
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2026-12-22T23:59:59">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>	
+						
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Pearl Drop Earrings</a></h3>
+									<p class="product-card__price"><del>$24.00</del> <span>$18.50</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="best featured new">
+							<article class="product-card" data-product-id="product-3">
+								<div class="product-card__image">
+									<span class="product-card__badge">20%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									</div>
+									
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2026-12-22T23:59:59">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>	
+									
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Gold Leaf Earrings</a></h3>
+									<p class="product-card__price"><del>$26.00</del> <span>$20.80</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="new">
+							<article class="product-card" data-product-id="product-4">
+								<div class="product-card__image">
+									<span class="product-card__badge">23%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									</div>
+									
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2026-12-30T00:00:00">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>	
+								
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Golden Drop Earrings</a></h3>
+									<p class="product-card__price"><del>$22.00</del> <span>$16.90</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="featured best">
+							<article class="product-card" data-product-id="product-5">
+								<div class="product-card__image">
+									<span class="product-card__badge">35%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/6a/86/1a/6a861add8d6414cbd10ed80c211a8036.jpg" class="img-fluid" alt="Rose gold stud earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/6a/86/1a/6a861add8d6414cbd10ed80c211a8036.jpg" class="img-fluid" alt="Rose gold stud earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/6a/86/1a/6a861add8d6414cbd10ed80c211a8036.jpg" class="img-fluid" alt="Rose gold stud earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/736x/6a/86/1a/6a861add8d6414cbd10ed80c211a8036.jpg" class="img-fluid" alt="Rose gold stud earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									</div>
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2027-01-05T00:00:00">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>		
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Rose Crystal Earrings</a></h3>
+									<p class="product-card__price"><del>$32.00</del> <span>$20.80</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="new featured">
+							<article class="product-card" data-product-id="product-6">
+								<div class="product-card__image">
+									<span class="product-card__badge">25%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+										
+									</div>
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2027-01-05T00:00:00">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>									
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Gold Diamond Earrings</a></h3>
+									<p class="product-card__price"><del>$28.00</del> <span>$21.00</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="best">
+							<article class="product-card" data-product-id="product-7">
+								<div class="product-card__image">
+									<span class="product-card__badge">25%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/53/e0/0a/53e00aea1c468dbf3bdd345fd931f4fa.jpg" class="img-fluid" alt="Aquamarine drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/53/e0/0a/53e00aea1c468dbf3bdd345fd931f4fa.jpg" class="img-fluid" alt="Aquamarine drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/53/e0/0a/53e00aea1c468dbf3bdd345fd931f4fa.jpg" class="img-fluid" alt="Aquamarine drop earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/53/e0/0a/53e00aea1c468dbf3bdd345fd931f4fa.jpg" class="img-fluid" alt="Aquamarine drop earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									</div>
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2027-01-05T00:00:00">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Aquamarine Drop Earrings</a></h3>
+									<p class="product-card__price"><del>$30.00</del> <span>$22.50</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+
+						<div class="col-6 col-lg-3 product-item" data-category="featured">
+							<article class="product-card" data-product-id="product-8">
+								<div class="product-card__image">
+									<span class="product-card__badge">23%</span>
+									<div class="swiper mySwiper">
+										<div class="swiper-wrapper">
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/58/ca/7d/58ca7d0dcd22212a808597076a5a0018.jpg" class="img-fluid" alt="Long chain earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/58/ca/7d/58ca7d0dcd22212a808597076a5a0018.jpg" class="img-fluid" alt="Long chain earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/58/ca/7d/58ca7d0dcd22212a808597076a5a0018.jpg" class="img-fluid" alt="Long chain earrings">
+											</div>
+											<div class="swiper-slide">
+												<img src="https://i.pinimg.com/1200x/58/ca/7d/58ca7d0dcd22212a808597076a5a0018.jpg" class="img-fluid" alt="Long chain earrings">
+											</div>
+										</div>
+										<div class="swiper-pagination product-media-pagination"></div>
+									</div>
+									<div class="product-card__actions">
+										<span class="product-card__cart-home"></span>
+										<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+										<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+										<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+									</div>
+									<div class="product-card__timer countdown mb-3"
+										data-countdown="2026-12-30T00:00:00">
+										<span class="days">00</span> D :
+										<span class="hours">00</span> H :
+										<span class="minutes">00</span> M :
+										<span class="seconds">00</span> S
+									</div>
+								</div>
+								<div class="product-card__body">
+									<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+									<h3 class="product-card__title"><a href="#">Long Chain Earrings</a></h3>
+									<p class="product-card__price"><del>$22.00</del> <span>$16.90</span></p>
+									<div class="product-card__cart-mobile"></div>	
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="split-banner .section-space">
+				<div class="row g-0">
+					<div class="col-md-6">
+						<div class="split-banner__left">
+							<img src="https://i.pinimg.com/1200x/61/e1/9e/61e19eb6e322bbfb085c7587abed6388.jpg" class="split-banner__image" alt="Woman wearing a pearl necklace">
+
+							<button type="button" class="hotspot hotspot--one" data-product="pearl-hairpin" aria-label="View product: pearl hairpin"><i class="bi bi-plus"></i></button>
+							<button type="button" class="hotspot hotspot--two" data-product="pearl-earring" aria-label="View product: pearl earring"><i class="bi bi-plus"></i></button>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="split-banner__right">
+							<img src="images/about_img2.jpg" class="split-banner__image" alt="Gold shell-shaped jewelry on teal background">
+							<div class="split-banner__content">
+								<h2 class="split-banner__title">Ancient Jewelry Collection</h2>
+								<p class="split-banner__meta">Light In Weight &nbsp;•&nbsp; 24 Karat Gold &nbsp;•&nbsp; Mooncart</p>
+								<p class="split-banner__text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+								<a href="#" class="split-banner__link">Explore Now <i class="bi bi-arrow-up-right"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="latest section-space" id="latest-arrivals">
+				<div class="container">
+					<div class="row g-4">
+						<div class="col-lg-3">
+							<h2 class="section-title mt-4">Browse Latest Arrivals</h2>
+							<p class="section-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>
+							<a href="#" class="btn-round btn-round border rounded-pill  text-decoration-none ">
+								<span class="btn-round__icon"><i class="bi bi-arrow-up-right"></i></span>
+								<span class="btn-round__label">View All</span>
+							</a>
+						</div>
+						<div class="col-lg-9">
+							<div class="swiper latest-swiper">
+								<div class="swiper-wrapper">
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-2">
+											<div class="product-card__image">
+												<span class="product-card__badge">25%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2026-12-28T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+												
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Pearl Drop Earrings</a></h3>
+												<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+												<div class="product-card__cart-mobile"></div>	
+											</div>
+										</article>
+									</div>
+
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-9">
+											<div class="product-card__image">
+												<span class="product-card__badge">25%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/67/77/3e/67773ea4e4992accb8ac7dd46371ff21.jpg" class="img-fluid" alt="Gold filigree earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/67/77/3e/67773ea4e4992accb8ac7dd46371ff21.jpg" class="img-fluid" alt="Gold filigree earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/67/77/3e/67773ea4e4992accb8ac7dd46371ff21.jpg" class="img-fluid" alt="Gold filigree earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/67/77/3e/67773ea4e4992accb8ac7dd46371ff21.jpg" class="img-fluid" alt="Gold filigree earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+												
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2027-01-05T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+												
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Gold Filigree Earrings</a></h3>
+												<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+												<div class="product-card__cart-mobile"></div>
+											</div>
+										</article>
+									</div>
+
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-10">
+											<div class="product-card__image">
+												<span class="product-card__badge">25%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9a/19/09/9a1909a72eda773ee6faecc6612155d1.jpg" class="img-fluid" alt="Silver hoop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9a/19/09/9a1909a72eda773ee6faecc6612155d1.jpg" class="img-fluid" alt="Silver hoop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9a/19/09/9a1909a72eda773ee6faecc6612155d1.jpg" class="img-fluid" alt="Silver hoop earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9a/19/09/9a1909a72eda773ee6faecc6612155d1.jpg" class="img-fluid" alt="Silver hoop earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+												
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2027-01-05T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+
+												
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Silver Hoop Earrings</a></h3>
+												<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+												<div class="product-card__cart-mobile"></div>
+											</div>
+										</article>
+									</div>
+
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-11">
+											<div class="product-card__image">
+												<span class="product-card__badge">20%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9c/2c/58/9c2c58cff519201b50cb5e3340f1731f.jpg" class="img-fluid" alt="Rose gold earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9c/2c/58/9c2c58cff519201b50cb5e3340f1731f.jpg" class="img-fluid" alt="Rose gold earrings">
+
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9c/2c/58/9c2c58cff519201b50cb5e3340f1731f.jpg" class="img-fluid" alt="Rose gold earrings">
+
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/9c/2c/58/9c2c58cff519201b50cb5e3340f1731f.jpg" class="img-fluid" alt="Rose gold earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2027-01-05T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+
+												
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Rose Gold Earrings</a></h3>
+												<p class="product-card__price"><del>$24.00</del> <span>$19.20</span></p>
+												<div class="product-card__cart-mobile"></div>
+											</div>
+										</article>
+									</div>
+
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-12">
+											<div class="product-card__image">
+												<span class="product-card__badge">24%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/3d/56/09/3d5609bebc4852d487a6f80b41e9cee0.jpg" class="img-fluid" alt="Blue topaz earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/3d/56/09/3d5609bebc4852d487a6f80b41e9cee0.jpg" class="img-fluid" alt="Blue topaz earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/3d/56/09/3d5609bebc4852d487a6f80b41e9cee0.jpg" class="img-fluid" alt="Blue topaz earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/3d/56/09/3d5609bebc4852d487a6f80b41e9cee0.jpg" class="img-fluid" alt="Blue topaz earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+												
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2027-01-05T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+												
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Blue Topaz Earrings</a></h3>
+												<p class="product-card__price"><del>$25.00</del> <span>$19.00</span></p>
+												<div class="product-card__cart-mobile"></div>
+											</div>
+										</article>
+									</div>
+
+									<div class="swiper-slide latest-swiper-slide">
+										<article class="product-card product-card--white2" data-product-id="product-13">
+											<div class="product-card__image">
+												<span class="product-card__badge">26%</span>
+												<div class="swiper mySwiper">
+													<div class="swiper-wrapper">
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/6e/21/2f/6e212fae3f84adcfd0108e19e6743441.jpg" class="img-fluid" alt="Silver chain earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/6e/21/2f/6e212fae3f84adcfd0108e19e6743441.jpg" class="img-fluid" alt="Silver chain earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/6e/21/2f/6e212fae3f84adcfd0108e19e6743441.jpg" class="img-fluid" alt="Silver chain earrings">
+														</div>
+														<div class="swiper-slide">
+															<img src="https://i.pinimg.com/1200x/6e/21/2f/6e212fae3f84adcfd0108e19e6743441.jpg" class="img-fluid" alt="Silver chain earrings">
+														</div>
+													</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+												</div>
+												
+												<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+												<div class="product-card__timer countdown mb-3"
+													data-countdown="2027-01-05T00:00:00">
+													<span class="days">00</span> D :
+													<span class="hours">00</span> H :
+													<span class="minutes">00</span> M :
+													<span class="seconds">00</span> S
+												</div>
+											</div>
+											<div class="product-card__body">
+												<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+												<h3 class="product-card__title"><a href="#">Silver Chain Earrings</a></h3>
+												<p class="product-card__price"><del>$27.00</del> <span>$20.00</span></p>
+												<div class="product-card__cart-mobile"></div>
+											</div>
+										</article>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="best-design section-space" id="best-design">
+				<div class="container">
+					<h2 class="section-title mb-4">Best Design Jewels</h2>
+					<div class="slider-wrap">
+						<div class="swiper design-swiper">
+							<div class="swiper-wrapper">
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-1">
+										<div class="product-card__image">
+											<span class="product-card__badge">25%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose flower earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose flower earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose flower earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/b9/12/5d/b9125dcbed8cbf91ee00220819ab5e92.jpg" class="img-fluid" alt="Rose flower earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+												
+											</div>
+												
+											<div class="product-card__actions">
+												<span class="product-card__cart-home"></span>
+												<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+												<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+												<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+											</div>
+										
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											
+										</div>
+										
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Rose Flower Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+									
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-2">
+										<div class="product-card__image">
+											<span class="product-card__badge">23%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/df/5a/dd/df5add3cbc20add1efad84fcd4ffdc60.jpg" class="img-fluid" alt="Pearl drop earrings">
+													</div>
+												</div>
+													<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+												
+											<div class="product-card__actions">
+												<span class="product-card__cart-home"></span>
+												<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+												<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+												<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+											</div>
+											
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>	
+											
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Pearl Drop Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-3">
+										<div class="product-card__image">
+											<span class="product-card__badge">25%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/c4/7d/87/c47d8787fcfcd532adcf33ceb6c96681.jpg" class="img-fluid" alt="Gold leaf earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+												<span class="product-card__cart-home"></span>
+												<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+												<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+												<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+											</div>
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											<div class="slider-line">
+												<div class="line-part active"></div>
+												<div class="line-part"></div>
+												<div class="line-part"></div>
+												<div class="line-part"></div>
+											</div>
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Gold Leaf Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-4">
+										<div class="product-card__image">
+											<span class="product-card__badge">25%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/736x/bc/98/df/bc98dfa8c7de515f5e7b52065b72eb6e.jpg" class="img-fluid" alt="Golden drop earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+												<span class="product-card__cart-home"></span>
+												<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+												<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+												<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+											</div>
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Golden Drop Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-14">
+										<div class="product-card__image">
+											<span class="product-card__badge">28%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/58/ee/40/58ee406b34c39ad19b2758e1c8fb3cbf.jpg" class="img-fluid" alt="Blush crystal earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/58/ee/40/58ee406b34c39ad19b2758e1c8fb3cbf.jpg" class="img-fluid" alt="Blush crystal earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/58/ee/40/58ee406b34c39ad19b2758e1c8fb3cbf.jpg" class="img-fluid" alt="Blush crystal earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/58/ee/40/58ee406b34c39ad19b2758e1c8fb3cbf.jpg" class="img-fluid" alt="Blush crystal earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+												<span class="product-card__cart-home"></span>
+												<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+												<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+												<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+											</div>
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Blush Crystal Earrings</a></h3>
+											<p class="product-card__price"><del>$26.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-6">
+										<div class="product-card__image">
+											<span class="product-card__badge">22%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/95/74/69/957469412994546b1a0c083d849cb993.jpg" class="img-fluid" alt="Gold diamond earrings">
+													</div>
+												</div>
+											<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											<div class="slider-line">
+												<div class="line-part active"></div>
+												<div class="line-part"></div>
+												<div class="line-part"></div>
+												<div class="line-part"></div>
+											</div>
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Gold Diamond Earrings</a></h3>
+											<p class="product-card__price"><del>$24.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-15">
+										<div class="product-card__image">
+											<span class="product-card__badge">25%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/ef/69/27/ef6927bd625a0b6989bdc3a2f6f53ff5.jpg" class="img-fluid" alt="Aquamarine earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/ef/69/27/ef6927bd625a0b6989bdc3a2f6f53ff5.jpg" class="img-fluid" alt="Aquamarine earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/ef/69/27/ef6927bd625a0b6989bdc3a2f6f53ff5.jpg" class="img-fluid" alt="Aquamarine earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/ef/69/27/ef6927bd625a0b6989bdc3a2f6f53ff5.jpg" class="img-fluid" alt="Aquamarine earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+											<div class="product-card__timer countdown mb-3"
+												data-countdown="2027-01-05T00:00:00">
+												<span class="days">00</span> D :
+												<span class="hours">00</span> H :
+												<span class="minutes">00</span> M :
+												<span class="seconds">00</span> S
+											</div>
+											
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Aquamarine Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+								<div class="swiper-slide design-swiper-slide">
+									<article class="product-card" data-product-id="product-16">
+										<div class="product-card__image">
+											<span class="product-card__badge">23%</span>
+											<div class="swiper mySwiper">
+												<div class="swiper-wrapper">
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/fa/fb/f3/fafbf37d9ab63a1b67957ae6045517a6.jpg" class="img-fluid" alt="Long chain earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/fa/fb/f3/fafbf37d9ab63a1b67957ae6045517a6.jpg" class="img-fluid" alt="Long chain earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/fa/fb/f3/fafbf37d9ab63a1b67957ae6045517a6.jpg" class="img-fluid" alt="Long chain earrings">
+													</div>
+													<div class="swiper-slide">
+														<img src="https://i.pinimg.com/1200x/fa/fb/f3/fafbf37d9ab63a1b67957ae6045517a6.jpg" class="img-fluid" alt="Long chain earrings">
+													</div>
+												</div>
+												<div class="swiper-pagination product-media-pagination mt-4"></div>
+											</div>
+											<div class="product-card__actions">
+													<span class="product-card__cart-home"></span>
+													<button type="button" class="product-card__action" data-bs-toggle="offcanvas" data-bs-target="#quickViewCanvas" aria-controls="quickViewCanvas" aria-label="Quick view" title="Quick view"> <i class="bi bi-eye"></i></button>
+													<button type="button" class="product-card__action" data-add-cart aria-label="Add to cart" title="Add to Cart"><i class="bi bi-bag"></i></button>
+													<button type="button" class="product-card__action" data-add-wishlist aria-label="Add to wishlist" title="Add to wishlist"><i class="bi bi-heart"></i></button>
+												</div>
+											<div class="product-card__timer mb-3 countdown" data-countdown="2027-01-10T00:00:00">
+												<span class="days" >00</span> D : <span class="hours">00</span> H : <span class="minutes">00</span> M : <span class="seconds">00</span> S
+											</div>
+										</div>
+										<div class="product-card__body">
+											<p class="product-card__rating"><i class="bi bi-star-fill"></i> 1 Review</p>
+											<h3 class="product-card__title"><a href="#">Long Chain Earrings</a></h3>
+											<p class="product-card__price"><del>$22.00</del> <span>$18.70</span></p>
+											<div class="product-card__cart-mobile"></div>
+										</div>
+									</article>
+								</div>
+
+							</div>
+						</div>
+
+					</div>
+					<div class="text-center mt-3 mt-lg-5">
+						<a href="#" class="btn-round border rounded-pill text-decoration-none">
+							<span class="btn-round__icon"><i class="bi bi-arrow-up-right"></i></span>
+							<span class="btn-round__label">View All</span>
+						</a>
+					</div>
+				</div>
+			</section>
+			<section class="interview pb-5" id="interview">
+				<div class="container text-center">
+					<h2 class="interview__label">Designer Interview</h2>
+					<blockquote class="interview__quote col-lg-10 mx-auto">
+						“At Mooncart, We Believe That Every Piece Of Jewelry Tells A Unique Story. To Give You An Exclusive Glimpse Into The Creative Minds Behind Our Exquisite Collections, We Sat Down With Our Talented Jewelry Designer”, John Doe.
+					</blockquote>
+				</div>
+			</section>
+			<div class="gallery" id="gallery">
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/736x/68/e2/bf/68e2bf37712b982d3b39dd19ac682159.jpg" alt="Jewelry craftsman at work">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/736x/7c/54/d1/7c54d13aeb21e55218c77ac132359b77.jpg" alt="Earring on stone">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item gallery__item--large">
+					<img src="https://i.pinimg.com/736x/09/56/c9/0956c9dafb1353b523fd762009d1dd05.jpg" alt="Model wearing a ring">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/736x/70/dc/01/70dc018d8bc8548cafc711dc6cca9755.jpg" alt="Gold necklace on display">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/1200x/91/5c/8b/915c8bae2140641271759ae66b386e28.jpg" alt="Ring on stone">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/1200x/22/5b/5f/225b5fd9aa9c3d4059cb984198abaaeb.jpg" alt="Stack of gold rings">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/1200x/10/42/51/104251cb2de33eab1e55205edf8f402f.jpg" alt="Bracelet on stand">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/1200x/a2/14/dc/a214dc8b92588cc26f4c41b84c330ce7.jpg" alt="Gold ring on white stone">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+				<a href="#" class="gallery__item"><img src="https://i.pinimg.com/1200x/8a/ac/76/8aac7669e45c47948704b3c52a75fa91.jpg" alt="Pearl earring">
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				</a>
+			</div>
+					<span class="gallery__icon"><i class="bi bi-instagram"></i></span>
+					<div class="overlay"></div>
+				
+			
+		</main>
+		
+		<footer class="footer" id="footer">
+			<div class="container">
+				<div class="row g-4">
+
+					<div class="col-lg-3 col-md-6">
+						<a class="footer__logo text-decoration-none" href="#home">
+							<svg width="36" height="36" viewBox="0 0 100 100"
+								fill="none" xmlns="http://www.w3.org/2000/svg">
+
+								<path d="M10 38 H24 C27 38 29 40 30 43 C33 61 47 73 64 73 C81 73 91 60 91 44"
+								stroke="white" stroke-width="5.5"
+								stroke-linecap="round" stroke-linejoin="round"/>
+
+								<path d="M54 20 A 23 23 0 1 0 82 52 A 19 19 0 1 1 54 20 Z"
+								fill="white"/>
+
+								<path d="M69 14 L70.8 19.2 L76 21 L70.8 22.8 L69 28 L67.2 22.8 L62 21 L67.2 19.2 Z"
+								fill="white"/>
+
+								<path d="M79 29 L81.2 35.3 L87.5 37.5 L81.2 39.7 L79 46 L76.8 39.7 L70.5 37.5 L76.8 35.3 Z"
+								fill="white"/>
+
+								<circle cx="48" cy="86" r="5.5" fill="white"/>
+								<circle cx="76" cy="86" r="5.5" fill="white"/>
+
+							</svg>
+
+							mooncart
+						</a>
+						<p class="footer__text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's.</p>
+						<div class="footer__social d-flex gap-3">
+							<a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+							<a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+							<a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+							<a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3 col-lg-2">
+							<h4 class="footer__heading">Category:</h4>
+						<ul class="footer__list list-unstyled">
+							<li><a href="#">Jewelry</a></li>
+							<li><a href="#">Collection</a></li>
+							<li><a href="#">Action-50%</a></li>
+							<li><a href="#">Outlet</a></li>
+							<li><a href="#">Jhumka</a></li>
+							<li><a href="#">Earrings</a></li>
+						</ul>
+					</div>
+
+					<div class="col-6 col-md-3 col-lg-2">
+						<h4 class="footer__heading">Customer:</h4>
+						<ul class="footer__list list-unstyled">
+							<li><a href="#">Payment and Delivery</a></li>
+							<li><a href="#">Contract Offer</a></li>
+							<li><a href="#">The Shops</a></li>
+							<li><a href="#">Shopping app</a></li>
+							<li><a href="#">Be an Affiliate</a></li>
+							<li><a href="#">Media Enquiries</a></li>
+						</ul>
+					</div>
+
+					<div class="col-6 col-md-3 col-lg-2">
+						<h4 class="footer__heading">About us:</h4>
+						<ul class="footer__list list-unstyled">
+							<li><a href="#">About the Brand</a></li>
+							<li><a href="#">News</a></li>
+							<li><a href="#">Stock</a></li>
+							<li><a href="#">Blog</a></li>
+							<li><a href="#">Sitemap</a></li>
+							<li><a href="#">Press Releases</a></li>
+						</ul>
+					</div>
+
+					<div class="col-6 col-md-3 col-lg-3">
+						<ul class="footer__contact list-unstyled">
+							<li><small>Online Shop</small><a href="tel:0643321233">(064) 332-1233</a></li>
+							<li><small>Service</small><a href="tel:0643325678">(064) 332-5678</a></li>
+							<li><small>Email:</small><a href="mailto:example@gmail.com">example@gmail.com</a></li>
+							<li><small>Timetable</small><span>Mon-Thu From 10:00 to 20:00</span><span>Mon-Sat From 10:00 to 19:00</span></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="footer__bottom">
+				<p class="mb-0 text-center">Copyright © 2023 <a href="#">Designstone</a> Theme. All Rights Reserved</p>
+			</div>
+		</footer>
+		<!-- jQuery -->
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+		<!-- Bootstrap 5.3.9 JS Bundle (navbar, dropdowns, collapse) -->
+		<script src="vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+		<!-- Swiper JS -->
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		
+		<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+		<!-- Our JavaScript -->
+		<!-- Initialize Swiper -->
+
+		<script>
+			// ---------- Product Swiper ----------
+			const swiper = new Swiper('.mySwiper', {
+				pagination: {
+					el: '.product-media-pagination',
+				},
+			});
+
+
+			// ---------- Category Swiper ----------
+			const categorySwiper = new Swiper(".category-swiper", {
+				slidesPerView:9,
+				loop: true,
+
+				autoplay: {
+					delay: 2000,
+					disableOnInteraction: false,
+				},
+				breakpoints: {
+				
+				375: {
+					slidesPerView: 3,
+				  },
+				  
+				  640: {
+					slidesPerView: 2,
+				  },
+				  768: {
+					slidesPerView: 4,
+				  },
+				  1024: {
+					slidesPerView: 9,
+				  },
+				},
+			});
+
+
+			// ---------- Latest Products Swiper ----------
+			const lastestSwiper = new Swiper(".latest-swiper", {
+				spaceBetween: 30,
+				slidesPerView: "auto",
+				loop: true,
+
+				autoplay: {
+					delay: 3000,
+					disableOnInteraction: false,
+				},
+				breakpoints: {
+				
+				375: {
+					slidesPerView: 2,
+				  },
+				  
+				  640: {
+					slidesPerView: 2,
+				  },
+				  768: {
+					slidesPerView: 2,
+				  },
+				  992: {
+					slidesPerView: 4,
+				  },
+				  1024: {
+					slidesPerView: 3,
+				  },
+				},
+			});
+
+
+			// ---------- Design Swiper ----------
+			const designSwiper = new Swiper(".design-swiper", {
+				spaceBetween: 30,
+				slidesPerView: "auto",
+				loop: true,
+
+				autoplay: {
+					delay: 3000,
+					disableOnInteraction: false,
+				},
+				breakpoints: {
+				
+				375: {
+					slidesPerView: 2,
+				  },
+				  
+				  640: {
+					slidesPerView: 2,
+				  },
+				  768: {
+					slidesPerView: 2,
+				  },
+				  992: {
+					slidesPerView: 4,
+				  },
+				  1024: {
+					slidesPerView: 4,
+				  },
+				},
+			});
+
+
+			// ---------- Countdown Timer ----------
+
+			(function () {
+
+				function initProductCountdowns() {
+
+					const countdowns = document.querySelectorAll(
+						".product-card__timer[data-countdown]"
+					);
+
+					countdowns.forEach(function (countdown) {
+
+						const expiry = new Date(
+							countdown.getAttribute("data-countdown")
+						).getTime();
+
+						const days = countdown.querySelector(".days");
+						const hours = countdown.querySelector(".hours");
+						const minutes = countdown.querySelector(".minutes");
+						const seconds = countdown.querySelector(".seconds");
+
+						if (
+							!days || !hours || !minutes || !seconds ||
+							isNaN(expiry)
+						) {
+							console.warn("Invalid countdown:", countdown);
+							return;
+						}
+							
+						let timer;
+
+						function updateTimer() {
+
+							const now = Date.now();
+							const distance = expiry - now;
+
+							if (distance <= 0) {
+								days.innerText = "00";
+								hours.innerText = "00";
+								minutes.innerText = "00";
+								seconds.innerText = "00";
+
+								clearInterval(timer);
+								return;
+							}
+
+							days.innerText = String(
+								Math.floor(distance / 86400000)
+							).padStart(2, "0");
+
+							hours.innerText = String(
+								Math.floor((distance % 86400000) / 3600000)
+							).padStart(2, "0");
+
+							minutes.innerText = String(
+								Math.floor((distance % 3600000) / 60000)
+							).padStart(2, "0");
+
+							seconds.innerText = String(
+								Math.floor((distance % 60000) / 1000)
+							).padStart(2, "0");
+						}
+
+						timer = setInterval(updateTimer, 1000);
+						updateTimer();
+
+					});
+
+				}
+
+				if (document.readyState === "loading") {
+					document.addEventListener(
+						"DOMContentLoaded",
+						initProductCountdowns
+					);
+				} else {
+					initProductCountdowns();
+				}
+
+			})();
+			
+			const $grid = $('.product-grid').isotope({
+				itemSelector: '.product-item',
+				layoutMode: 'fitRows',
+				filter: '*'
+			});
+
+			$('.product-tabs').on('click', 'button', function () {
+			
+				$('.product-tabs__btn').removeClass('is-active');
+				$(this).addClass('is-active');
+
+				const filterValue = $(this).attr('data-filter');
+
+					$grid.isotope({
+						filter: function () {
+
+							if (filterValue === '*') {
+								return true;
+							}
+
+							const categories = $(this).attr('data-category');
+
+							return categories && categories.split(' ').includes(filterValue.replace('.', ''));
+
+						}
+					});
+
+				});
+				
+				
+				let quickViewSwiper;
+
+				$('#quickViewCanvas').on('show.bs.offcanvas', function (event) {
+
+					const button = $(event.relatedTarget);
+					const productCard = button.closest('.product-card');
+
+					// Product images
+					const images = productCard.find('.swiper-slide img');
+
+					// Product details
+					const title = productCard.find('.product-card__title').text().trim();
+					const oldPrice = productCard.find('.product-card__price del').text().trim();
+					const price = productCard.find('.product-card__price span').text().trim();
+					const discount = productCard.find('.product-card__badge').text().trim();
+
+					// Clear previous images
+					$('#quickViewSlides').empty();
+
+					// Add clicked product images
+					images.each(function () {
+
+						const imageSrc = $(this).attr('src');
+						const imageAlt = $(this).attr('alt');
+
+						$('#quickViewSlides').append(`
+							<div class="swiper-slide">
+								<img src="${imageSrc}" alt="${imageAlt}" class="img-fluid">
+							</div>
+						`);
+
+					});
+
+					// Product details
+					$('#quickViewTitle').text(title);
+					$('#quickViewOldPrice').text(oldPrice);
+					$('#quickViewPrice').text(price);
+					
+					if (discount) {
+							$('#quickViewDiscount').text(discount + ' OFF').show();
+						} else {
+							$('#quickViewDiscount').hide();
+						}
+
+					// Destroy previous slider
+					if (quickViewSwiper) {
+						quickViewSwiper.destroy(true, true);
+					}
+
+					// Initialize slider
+					quickViewSwiper = new Swiper('.quickViewSwiper', {
+						slidesPerView: 1,
+						spaceBetween: 10,
+						loop: images.length > 1,
+
+						pagination: {
+							el: '.quick-view-pagination',
+							clickable: true,
+						},
+					});
+
+				});
+
+		</script>
+
+		<script src="mooncart.js"></script>
+	</body>
+</html>

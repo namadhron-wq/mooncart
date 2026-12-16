@@ -1,0 +1,46 @@
+$font-heading: 'Cormorant Garamond', serif;
+$font-body: 'Poppins', sans-serif;
+
+$primary: #d08e37;
+$secondary: #1f1f1f;
+
+$color-dark: #1f1f1f;  	   
+$color-text: #777777;      
+$color-muted: #818181;     
+$color-accent: #d08e37;    
+$color-pink: #f9d6d2;      
+$color-cream: #fdf8f0;     
+$color-soft: #f0f3f8;      
+$color-grey: #f3f3f3;     
+$color-teal: #1f9c92;      
+$color-border: #c5c5c5;
+$color-white: #ffffff;
+
+$section-space: 80px;
+$section-space-sm: 50px;
+
+$btn-padding-y:10px;
+
+
+
+//modal vaiables
+$modal-inner-padding : 30px;
+$modal-content-border-radius: 0;
+
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 992px;
+$bp-xl: 1200px;
+$bp-xxl: 1400px;
+
+@mixin up($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin down($breakpoint) {
+  @media (max-width: $breakpoint - 0.02px) {
+    @content;
+  }
+}

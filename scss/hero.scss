@@ -1,0 +1,61 @@
+@import 'variable';
+
+.hero {
+  background-color: $color-grey;
+  
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 50px 20px;
+
+    @include up($bp-lg) {
+      min-height: 650px;
+      padding: 20px 60px 0 10vw;
+    }
+	@include up($bp-xl) {
+      min-height: 650px;
+      padding: 20px 60px 0 14vw;
+    }
+  }
+
+  &__title {
+    max-width: max-content;
+    margin-bottom: 18px;
+    font-family: $font-heading;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1;
+
+    @include up($bp-lg) {
+      font-size: 4.5rem;
+    }
+	@include up($bp-xl) {
+      font-size: 5.5rem;
+    }
+  }
+
+  &__text {
+    max-width: 88%;
+    margin-bottom: 35px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: $color-muted;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+
+    @include up($bp-lg) {
+      height: 560px;
+    }
+
+    @include up($bp-xxl) {
+      height: 739px;
+    }
+  }
+}

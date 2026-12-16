@@ -1,0 +1,144 @@
+@import "variable";
+
+
+.category-strip {
+		padding: 40px 0;
+		border-bottom: 1px solid $color-border;
+		display: block;
+		
+		@include up($bp-xl){
+			padding: 50px 0;
+		}
+		
+		.container-custom {
+		  width: 100%;
+		  max-width: 1440px;
+		  margin: 0 auto;
+		  padding: 0 15px;
+		}
+	}
+
+.category-item {
+	text-align: center;
+	color: $color-dark;
+
+	i {
+		display: block;
+		font-size: 40px;
+		line-height: 1;
+		color: $color-accent;
+		transition: transform 0.3s ease;
+		
+		@include up($bp-lg) {
+			font-size: 50px;
+		}
+	}
+
+	h3 {
+		margin: 12px 0 2px;
+		font-size: 17px;
+		font-weight: 400;
+	}
+
+	p {
+		margin: 0;
+		font-size: 13px;
+		color: $color-muted;
+	}
+
+	&:hover {
+		i {
+			transform: translateY(-4px);
+		}
+
+		h3 {
+			color: $color-accent;
+		}
+	}
+}
+
+.featured {
+	padding: 35px 0 90px;
+	
+	@include up($bp-lg) {
+		padding: 110px 0 120px;
+	}
+
+
+	.section-title{
+		margin-top: 20px;
+	}
+	&__tile {
+		position: relative;
+		display: block;
+		overflow: hidden;
+
+
+
+		img {	
+			display: block;
+			width: 100%;
+			aspect-ratio: 4 / 3;
+			object-fit: cover;
+			transition: transform 0.5s ease;
+			transform: scale(1);
+		}
+
+		&:hover img {
+			transform: scale(1.08);	
+
+		}
+		&:hover .featured__label {
+			opacity: 1;
+			visibility: visible;
+			transform: scale(0.9);
+		}
+	}
+
+	&__tile--label {
+		box-shadow: 0 0 0 1px $color-border;
+
+	}
+
+	&__label {
+		inset: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		background-color: rgb(255 255 255 / 67%);
+		color: $color-dark;
+		height: 100%;
+		width: 100%;
+		justify-self: center;
+		transition: 0.7s ease;
+
+		
+			@include up($bp-lg){
+				height: 100%;
+				width: 100%;
+				opacity: 0;
+				visibility: hidden;
+			}
+
+
+		strong {
+			font-family: $font-heading;
+			font-size: 20px;
+			font-weight: 500;
+			margin: 15px;
+			margin-top: 30px;
+			
+			@include up($bp-lg){
+				font-size: 1.5rem;
+			}
+		}
+
+		small {
+		font-size: 15px;
+		font-weight: 500;
+		text-decoration: underline;
+		}
+		
+	}
+}	
